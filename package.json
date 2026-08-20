@@ -1,6 +1,6 @@
 {
   "name": "dsh-desktop",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "DeepSeek Harness Desktop - Electron wrapper that spawns the dsh web backend and hosts the UI in a native window",
   "main": "main.js",
