@@ -17,7 +17,7 @@
     "dist:linux": "electron-builder --linux"
   },
   "dependencies": {
-    "@deepseek-ai/dsh": "^0.1.0-rc.6"
+    "@deepseek-ai/dsh": "^0.1.0-rc.8"
   },
   "devDependencies": {
     "electron": "^43.4.1",
